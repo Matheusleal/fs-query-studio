@@ -6,6 +6,7 @@ open System.Text.Json
 open Xunit
 open FSharpQueryStudio.Protocol
 open FSharpQueryStudio.Connectors
+open FSharpQueryStudio.Samples
 open FSharpQueryStudio.Security
 
 [<Fact>]

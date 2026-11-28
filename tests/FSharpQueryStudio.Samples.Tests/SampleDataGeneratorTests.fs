@@ -1,10 +1,10 @@
-namespace FSharpQueryStudio.Connectors.Tests
+namespace FSharpQueryStudio.Samples.Tests
 
 open System
 open System.IO
 open System.Text.Json
 open Xunit
-open FSharpQueryStudio.Connectors
+open FSharpQueryStudio.Samples
 
 module SampleDataGeneratorTests =
 

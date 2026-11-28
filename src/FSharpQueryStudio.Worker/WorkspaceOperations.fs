@@ -8,6 +8,7 @@ open FSharpQueryStudio.Protocol
 open FSharpQueryStudio.Storage
 open FSharpQueryStudio.Security
 open FSharpQueryStudio.Connectors
+open FSharpQueryStudio.Samples
 open FSharpQueryStudio.Execution
 
 [<CLIMutable>]

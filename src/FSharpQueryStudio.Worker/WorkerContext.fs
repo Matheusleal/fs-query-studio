@@ -12,6 +12,7 @@ open FSharpQueryStudio.Results
 open FSharpQueryStudio.Fsac
 open FSharpQueryStudio.Storage
 open FSharpQueryStudio.Connectors
+open FSharpQueryStudio.Samples
 open FSharpQueryStudio.Security
 
 module WorkerContext =
