@@ -14,12 +14,6 @@
   </ItemGroup>
 
   <ItemGroup>
-    <Compile Include="SqlDialect.fs" />
-    <Compile Include="SqlPushdownPlan.fs" />
-    <Compile Include="RecordReaders.fs" />
-    <Compile Include="ExpressionPushdownTranslator.fs" />
-    <Compile Include="SqlPushdownQuery.fs" />
-    <Compile Include="SqlComputationExtensions.fs" />
     <Compile Include="FileSqliteEngine.fs" />
     <Compile Include="AdvancedSampleInitScripts.fs" />
     <Compile Include="AdvancedSampleNotebookCommon.fs" />
@@ -56,6 +50,7 @@
 
   <ItemGroup>
     <ProjectReference Include="..\FSharpQueryStudio.Connectors.Abstractions\FSharpQueryStudio.Connectors.Abstractions.fsproj" />
+    <ProjectReference Include="..\FSharpQueryStudio.QueryEngine\FSharpQueryStudio.QueryEngine.fsproj" />
     <ProjectReference Include="..\FSharpQueryStudio.Connectors.Sqlite\FSharpQueryStudio.Connectors.Sqlite.fsproj" />
     <ProjectReference Include="..\FSharpQueryStudio.Connectors.SqlServer\FSharpQueryStudio.Connectors.SqlServer.fsproj" />
     <ProjectReference Include="..\FSharpQueryStudio.Connectors.PostgreSql\FSharpQueryStudio.Connectors.PostgreSql.fsproj" />
