@@ -8,6 +8,8 @@ Este diretório centraliza propostas arquiteturais, RFCs (Request for Comments) 
 
 | Proposta / Documento | Data / Status | Escopo / Descrição |
 |---|---|---|
+| [`proposta-suporte-csharp-scripting-polyglot-notebooks.md`](proposta-suporte-csharp-scripting-polyglot-notebooks.md) | Novembro 2026 — Planejado | Suporte a C# Scripting (Roslyn) e cadernos poliglotas (`.fsqnb`), projeção de tipos anônimos/POCOs e consultas LINQ. |
+| [`proposta-modularizacao-arquitetural-e-desacoplamento-de-componentes.md`](proposta-modularizacao-arquitetural-e-desacoplamento-de-componentes.md) | Novembro 2026 — Planejado | Plano diretor de desacoplamento do monolito Connectors, extração do QueryEngine, Codegen, Samples, abstração do Execution e modularização de Handlers. |
 | [`proposta-melhorias-qualidade-e-performance.md`](proposta-melhorias-qualidade-e-performance.md) | Novembro 2026 — Em Andamento | Proposta técnica de melhorias de qualidade, resiliência e performance do F# Worker, cache de esquemas e engine analítica. |
 | [`proposta-melhorias-arquiteturais-e-remocao-codigo-morto.md`](proposta-melhorias-arquiteturais-e-remocao-codigo-morto.md) | Novembro 2026 — Planejado | Análise integral pós-migração desktop → VS Code: inventário e remoção de código não utilizado da era Avalonia (~1.200 linhas) e modernização arquitetural. |
 

@@ -1,0 +1,46 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <AssemblyAttribute Include="System.Runtime.CompilerServices.InternalsVisibleToAttribute">
+      <_Parameter1>FSharpQueryStudio.Connectors</_Parameter1>
+    </AssemblyAttribute>
+    <AssemblyAttribute Include="System.Runtime.CompilerServices.InternalsVisibleToAttribute">
+      <_Parameter1>FSharpQueryStudio.Connectors.Tests</_Parameter1>
+    </AssemblyAttribute>
+    <AssemblyAttribute Include="System.Runtime.CompilerServices.InternalsVisibleToAttribute">
+      <_Parameter1>FSharpQueryStudio.QueryEngine.Tests</_Parameter1>
+    </AssemblyAttribute>
+    <AssemblyAttribute Include="System.Runtime.CompilerServices.InternalsVisibleToAttribute">
+      <_Parameter1>FSharpQueryStudio.Worker</_Parameter1>
+    </AssemblyAttribute>
+  </ItemGroup>
+
+  <ItemGroup>
+    <Compile Include="Dialects/SqliteDialect.fs" />
+    <Compile Include="Dialects/PostgreSqlDialect.fs" />
+    <Compile Include="Dialects/SqlServerDialect.fs" />
+    <Compile Include="Dialects/MySqlDialect.fs" />
+    <Compile Include="Dialects/MariaDbDialect.fs" />
+    <Compile Include="Dialects/OracleDialect.fs" />
+    <Compile Include="SqlDialect.fs" />
+    <Compile Include="SqlPushdownPlan.fs" />
+    <Compile Include="RecordReaders.fs" />
+    <Compile Include="ExpressionPushdownTranslator.fs" />
+    <Compile Include="SqlPushdownQuery.fs" />
+    <Compile Include="SqlComputationExtensions.fs" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Serilog" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\FSharpQueryStudio.Connectors.Abstractions\FSharpQueryStudio.Connectors.Abstractions.fsproj" />
+    <ProjectReference Include="..\FSharpQueryStudio.Protocol\FSharpQueryStudio.Protocol.fsproj" />
+  </ItemGroup>
+
+</Project>

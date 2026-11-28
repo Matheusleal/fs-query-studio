@@ -1,8 +1,9 @@
-﻿namespace FSharpQueryStudio.Connectors
+namespace FSharpQueryStudio.Samples
 
 open System
 open System.IO
 open FSharpQueryStudio.Protocol
+open FSharpQueryStudio.Connectors
 open AdvancedSampleInitScripts
 open AdvancedSampleNotebooksPostgres
 open AdvancedSampleNotebooksSqlServer

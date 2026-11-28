@@ -14,8 +14,14 @@
     <Compile Include="NdjsonStream.fs" />
     <Compile Include="HostChannel.fs" />
     <Compile Include="WorkspaceOperations.fs" />
-    <Compile Include="Handlers.fs" />
     <Compile Include="BridgeSecretStore.fs" />
+    <Compile Include="WorkerContext.fs" />
+    <Compile Include="ExecutionHandlers.fs" />
+    <Compile Include="AnalysisHandlers.fs" />
+    <Compile Include="ResultsHandlers.fs" />
+    <Compile Include="ConnectionHandlers.fs" />
+    <Compile Include="WorkspaceHandlers.fs" />
+    <Compile Include="Handlers.fs" />
     <Compile Include="Program.fs" />
   </ItemGroup>
 
@@ -26,6 +32,8 @@
   <ItemGroup>
     <ProjectReference Include="..\FSharpQueryStudio.Logging\FSharpQueryStudio.Logging.fsproj" />
     <ProjectReference Include="..\FSharpQueryStudio.Protocol\FSharpQueryStudio.Protocol.fsproj" />
+    <ProjectReference Include="..\FSharpQueryStudio.QueryEngine\FSharpQueryStudio.QueryEngine.fsproj" />
+    <ProjectReference Include="..\FSharpQueryStudio.Samples\FSharpQueryStudio.Samples.fsproj" />
     <ProjectReference Include="..\FSharpQueryStudio.Execution\FSharpQueryStudio.Execution.fsproj" />
     <ProjectReference Include="..\FSharpQueryStudio.Results\FSharpQueryStudio.Results.fsproj" />
     <ProjectReference Include="..\FSharpQueryStudio.Fsac\FSharpQueryStudio.Fsac.fsproj" />
