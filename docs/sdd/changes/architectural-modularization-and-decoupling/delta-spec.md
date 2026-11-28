@@ -14,6 +14,15 @@ the worker dispatcher shall route requests across specialized modular handler mo
 
 When the automated test runner executes the test suite,
 the test runner shall validate FSharpQueryStudio.QueryEngine via a dedicated test project maintaining 100.00% line coverage and at least 2 distinct tests per scenario.
+
+When the solution builds,
+the build system shall compile FSharpQueryStudio.Samples as an independent project containing demo dataset generators, Docker Compose templates, initialization scripts, and bilingual sample notebooks.
+
+When creating sample or advanced workspaces,
+the workspace handlers and sample generators shall use FSharpQueryStudio.Samples to generate sample files, SQLite demo databases, and language-specific sample notebooks.
+
+When an evaluation session is requested,
+the execution engine shall support session abstraction through IEvaluationSession and SessionKey to allow pluggable language evaluators.
 ```
 
 ## 2. MODIFIED

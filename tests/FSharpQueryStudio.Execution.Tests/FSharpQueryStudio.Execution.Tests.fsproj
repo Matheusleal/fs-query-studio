@@ -15,6 +15,7 @@
     <Compile Include="Tests.fs" />
     <Compile Include="SessionStoreTests.fs" />
     <Compile Include="EvaluationTests.fs" />
+    <Compile Include="ExecutionAbstractionsTests.fs" />
   </ItemGroup>
 
   <ItemGroup>
