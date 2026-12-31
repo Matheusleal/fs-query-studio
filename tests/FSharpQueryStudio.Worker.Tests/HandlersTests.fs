@@ -7,6 +7,7 @@ open System.Threading.Tasks
 open Xunit
 open FSharpQueryStudio.Protocol
 open FSharpQueryStudio.Connectors
+open FSharpQueryStudio.Samples
 open FSharpQueryStudio.Execution
 open FSharpQueryStudio.Storage
 open FSharpQueryStudio.Worker

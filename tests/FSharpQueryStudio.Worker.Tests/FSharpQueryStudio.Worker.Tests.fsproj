@@ -45,6 +45,8 @@
     <ProjectReference Include="..\..\src\FSharpQueryStudio.Connectors.Excel\FSharpQueryStudio.Connectors.Excel.fsproj" />
     <ProjectReference Include="..\..\src\FSharpQueryStudio.Connectors.Rest\FSharpQueryStudio.Connectors.Rest.fsproj" />
     <ProjectReference Include="..\..\src\FSharpQueryStudio.Connectors\FSharpQueryStudio.Connectors.fsproj" />
+    <ProjectReference Include="..\..\src\FSharpQueryStudio.QueryEngine\FSharpQueryStudio.QueryEngine.fsproj" />
+    <ProjectReference Include="..\..\src\FSharpQueryStudio.Samples\FSharpQueryStudio.Samples.fsproj" />
     <ProjectReference Include="..\..\src\FSharpQueryStudio.Worker\FSharpQueryStudio.Worker.fsproj" />
     <ProjectReference Include="..\..\src\FSharpQueryStudio.Storage\FSharpQueryStudio.Storage.fsproj" />
   </ItemGroup>

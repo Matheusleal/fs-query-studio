@@ -8,6 +8,7 @@ open System.Threading.Tasks
 open System.Text.Json
 open Serilog
 open FSharpQueryStudio.Protocol
+open FSharpQueryStudio.Samples
 
 open System.Collections.Concurrent
 open System.Data

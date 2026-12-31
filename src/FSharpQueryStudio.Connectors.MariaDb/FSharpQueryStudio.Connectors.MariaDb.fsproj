@@ -5,7 +5,6 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <Compile Include="MariaDbDialect.fs" />
     <Compile Include="MariaDbConnector.fs" />
     <Compile Include="MariaDbDescriptor.fs" />
   </ItemGroup>
@@ -16,6 +15,7 @@
 
   <ItemGroup>
     <ProjectReference Include="..\FSharpQueryStudio.Connectors.Abstractions\FSharpQueryStudio.Connectors.Abstractions.fsproj" />
+    <ProjectReference Include="..\FSharpQueryStudio.QueryEngine\FSharpQueryStudio.QueryEngine.fsproj" />
     <ProjectReference Include="..\FSharpQueryStudio.Protocol\FSharpQueryStudio.Protocol.fsproj" />
     <ProjectReference Include="..\FSharpQueryStudio.Security\FSharpQueryStudio.Security.fsproj" />
   </ItemGroup>
