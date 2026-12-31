@@ -3,6 +3,16 @@ namespace FSharpQueryStudio.Connectors
 open System
 open FSharpQueryStudio.Protocol
 
+[<AutoOpen>]
+module ConnectorKindExtensions =
+    type ConnectorKind with
+        static member Sqlite = ConnectorKind("Sqlite")
+        static member PostgreSql = ConnectorKind("PostgreSql")
+        static member SqlServer = ConnectorKind("SqlServer")
+        static member MySql = ConnectorKind("MySql")
+        static member MariaDb = ConnectorKind("MariaDb")
+        static member Oracle = ConnectorKind("Oracle")
+
 /// Identifies the target SQL dialect for pushdown syntax generation (e.g. LIMIT vs TOP/OFFSET).
 [<RequireQualifiedAccess>]
 type SqlDialect =
